@@ -43,6 +43,13 @@ Intégrations retenues pour cette famille dans le [lot 3 (décision Go / No-Go)]
 | `nasuni` | Nasuni File Platform | APPROVE | Sentinel ; Google SecOps |
 | `ctera` | CTERA | APPROVE | Sentinel (CTERA) |
 
+Lot 4 ([décision Go / No-Go détaillée](docs/lot4-go-no-go.md)) :
+
+| Package | Produit | Décision | Preuve de demande |
+|---|---|---|---|
+| `velero` | Velero | APPROVE | Datadog velero |
+| `minio` | MinIO | HOLD | Preuve de demande à trouver |
+
 ## Autres familles
 
 - [elastic-identity-integrations](https://github.com/zmour/elastic-identity-integrations) : les sources d'identité, d'IAM et de PAM
